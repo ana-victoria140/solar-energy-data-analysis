@@ -7,7 +7,6 @@
 [![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-11557c)](https://matplotlib.org/)
 
 🌐 **Idioma / Language:** [🇧🇷 Português](#português) | [🇺🇸 English](#english)
-
 ---
 
 ## Português
@@ -72,9 +71,9 @@ pip install -r requirements.txt
 python src/generate_sample_data.py
 python src/clean_data.py
 python src/analyze_efficiency.py
+´´´
 
-English
-
+## English
 📌 Project Overview
 This project implements an end-to-end data engineering and applied physics pipeline on hourly telemetry time-series data from a photovoltaic (PV) module (A = 2.0 m²) over a 30-day operating period.
 
