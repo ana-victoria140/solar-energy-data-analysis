@@ -6,9 +6,9 @@
 [![NumPy](https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?logo=numpy&logoColor=white)](https://numpy.org/)
 [![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-11557c)](https://matplotlib.org/)
 
-🌐 **Idioma / Language:** [🇧🇷 Português](#português) | [🇺🇸 English](#english)
----
+🌐 **Idioma / Language:** [🇧🇷 Português](#portugues) | [🇺🇸 English](#english)---
 
+<a name="portugues"></a>
 ## Português
 
 ### 📌 Visão Geral do Projeto
@@ -73,6 +73,7 @@ python src/clean_data.py
 python src/analyze_efficiency.py
 ´´´
 
+<a name="english"></a>
 ## English
 📌 Project Overview
 This project implements an end-to-end data engineering and applied physics pipeline on hourly telemetry time-series data from a photovoltaic (PV) module (A = 2.0 m²) over a 30-day operating period.
