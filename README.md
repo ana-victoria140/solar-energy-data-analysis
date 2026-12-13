@@ -34,3 +34,40 @@ solar-energy-data-analysis/
 │   └── summary_metrics.csv            # Indicadores físicos e estatísticos consolidados
 ├── requirements.txt
 └── README.md
+
+🧹 Tratamento e Qualidade de Dados (src/clean_data.py)
+Deduplicação temporal: Remoção de 6 registros duplicados para garantir continuidade horária exata (30 dias × 24 h = 720 registros).
+
+Restrição física de não-negatividade: Correção de 10 leituras negativas noturnas de potência (ruído de offset de sensor) para 0,0 W.
+
+Interpolação linear: Preenchimento de 16 valores ausentes (NaN) preservando a suavidade da curva diurna de irradiância e temperatura.
+
+🔬 Modelagem Física e Resultados Obtidos (src/analyze_efficiency.py)
+Para o regime ativo diurno (G > 50 W/m²), a eficiência instantânea de conversão foi calculada pela relação física:
+
+η = [ Pelétrica / (G × A) ] × 100
+
+Métrica / Indicador,Valor Obtido,Interpretação Física
+Energia Total Acumulada (30 dias),87.65 kWh,Integração horária da potência ativa gerada
+Geração Média Diária,2.92 kWh/dia,Produtividade média diária do módulo
+Potência Pico Registrada,403.33 W,Máxima geração sob alta irradiância
+Eficiência Fotovoltaica Média (η),20.18 %,Rendimento médio em operação real (G > 50 W/m²)
+Temperatura Máxima do Módulo,47.9 °C,Pico térmico atingido em horário de alta radiação
+Correlação Irradiância × Potência (r),0.9956,Forte dependência linear com o fluxo radiativo incidente
+Correlação Temp. Módulo × Eficiência (r),-0.5671,Correlação negativa confirmando perda térmica
+Coeficiente Térmico Empírico (γ),-0.539 %/°C,Queda relativa de eficiência acima de 25 °C (STC)
+
+📊 Visualizações Geradas
+1. Potência Elétrica vs. Irradiância Solar (Efeito Térmico)
+A dispersão evidencia a proporcionalidade direta entre irradiância e potência, enquanto o gradiente de cor mostra que, para um mesmo nível de irradiância, temperaturas mais elevadas do módulo reduzem a potência entregue.
+
+2. Degradação Térmica da Eficiência Fotovoltaica
+A regressão linear sobre os pontos diurnos quantifica o coeficiente de temperatura empírico (γ) em relação à condição padrão de teste (STC, 25 °C), comportamento característico de células de silício cristalino.
+
+🚀 Como Executar Localmente
+git clone [https://github.com/ana-victoria140/solar-energy-data-analysis.git](https://github.com/ana-victoria140/solar-energy-data-analysis.git)
+cd solar-energy-data-analysis
+pip install -r requirements.txt
+python src/generate_sample_data.py
+python src/clean_data.py
+python src/analyze_efficiency.py
