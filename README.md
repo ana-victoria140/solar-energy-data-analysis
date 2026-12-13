@@ -6,9 +6,12 @@
 [![NumPy](https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?logo=numpy&logoColor=white)](https://numpy.org/)
 [![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-11557c)](https://matplotlib.org/)
 
-🌐 **Idioma / Language:** [🇧🇷 Português](#portugues) | [🇺🇸 English](#english)---
+🌐 **Idioma / Language:** [🇧🇷 Português](#portugues) | [🇺🇸 English](#english)
+
+---
 
 <a name="portugues"></a>
+
 ## Português
 
 ### 📌 Visão Geral do Projeto
