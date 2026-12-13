@@ -140,7 +140,6 @@ python src/generate_sample_data.py
 python src/clean_data.py
 python src/analyze_efficiency.py
 
-👩‍🔬 Autora / Author
-Ana Victoria Fossa — Engenharia Física (UNILA) | Python • Data Analysis • Applied Physics
-
-LinkedIn • GitHub • Credly
+## 👩‍🔬 Autora / Author
+**Ana Victoria Fossa** — Engenharia Física (UNILA) | Python • Data Analysis • Applied Physics  
+[LinkedIn](https://www.linkedin.com/in/victoriaf1999/) • [GitHub](https://github.com/ana-victoria140) • [Credly](https://www.credly.com/users/ana-victoria-fossa)
