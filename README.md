@@ -83,7 +83,9 @@ This project implements an end-to-end data engineering and applied physics pipel
 
 The workflow combines sensor data-cleaning best practices with physical PV conversion modeling, quantifying how solar irradiance (G) and module operating temperature (Tmod) govern electrical power output (P) and instantaneous conversion efficiency (η).
 
-⚙️ Repository Structure
+### ⚙️ Repository Structure
+
+```text
 solar-energy-data-analysis/
 ├── data/
 │   ├── solar_telemetry_raw.csv        # Raw telemetry with injected sensor anomalies (726 rows)
@@ -98,6 +100,7 @@ solar-energy-data-analysis/
 │   └── summary_metrics.csv            # Consolidated physical and statistical metrics
 ├── requirements.txt
 └── README.md
+```
 
 🧹 Data Cleaning & Quality Pipeline (src/clean_data.py)
 Timestamp deduplication: Removes 6 duplicate entries to restore strict hourly continuity (30 days × 24 h = 720 records).
@@ -110,6 +113,7 @@ Linear interpolation: Imputes 16 isolated missing values (NaN) while preserving 
 Under active daylight conditions (G > 50 W/m²), instantaneous conversion efficiency is computed via:
 
 η = [ Pelectrical / (G × A) ] × 100
+
 | Metric / Indicator | Value | Physical Interpretation |
 | :--- | :---: | :--- |
 | **Total Accumulated Energy (30d)** | `87.65 kWh` | Hourly integration of active electrical power |
