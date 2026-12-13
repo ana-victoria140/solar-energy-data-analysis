@@ -33,6 +33,7 @@ solar-energy-data-analysis/
 │   └── summary_metrics.csv            # Indicadores físicos e estatísticos consolidados
 ├── requirements.txt
 └── README.md
+```
 
 🧹 Tratamento e Qualidade de Dados (src/clean_data.py)
 Deduplicação temporal: Remoção de 6 registros duplicados para garantir continuidade horária exata (30 dias × 24 h = 720 registros).
