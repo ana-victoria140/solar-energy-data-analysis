@@ -1,0 +1,9 @@
+metric,value
+total_energy_30d_kwh,87.65
+daily_avg_energy_kwh,2.92
+peak_power_w,403.33
+mean_pv_efficiency_pct,20.18
+max_module_temp_c,47.9
+pearson_irradiance_vs_power,0.9956
+pearson_module_temp_vs_efficiency,-0.5671
+empirical_temp_coeff_pct_per_c,-0.539
